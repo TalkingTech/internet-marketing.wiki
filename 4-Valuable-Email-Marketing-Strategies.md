@@ -2,7 +2,7 @@
 
 The email is one of the most effective means of business communication. It is fast, less intrusive and generally cheap to send. People usually find emails a more acceptable option than most forms of business communications. Likewise, in the marketing scene- where the same benefits apply.
 
-Unfortunately, many people struggle with making email marketing work for them. In most cases, businesses waste time and money sending newsletters that are hardly opened, let alone read. There is a science to email marketing; knowing when to send them, the length of each newsletter or how to manage a subscriber list. I spoke with Kaleiko who are email marketing specialist [with a great email checker](https://www.kalexiko.com/seo-birmingham)about the main ways to keep effective.
+Unfortunately, many people struggle with making email marketing work for them. In most cases, businesses waste time and money sending newsletters that are hardly opened, let alone read. There is a science to email marketing; knowing when to send them, the length of each newsletter or how to manage a subscriber list. I spoke with Kaleiko who are email marketing specialist [with a great email checker] (https://www.kalexiko.com/seo-birmingham)about the main ways to keep effective.
 
 
 ## Keep detailed and segmented lists
