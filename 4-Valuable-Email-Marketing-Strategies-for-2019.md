@@ -1,8 +1,8 @@
-![email](http://www.ecolover.co.uk/alux/email.png)
+<a data-flickr-embed="true"  href="https://www.flickr.com/photos/123708266@N08/13938681714/in/photolist-neHosw-nX43dj-oPnJX8-7AAYjK-22Q9G-7WHQ6C-8p6itB-aqx6HV-2rRCLa-cBzfb-5zgEtQ-8e9Q2g-bmdons-diApiW-8Dn17q-dhMY6w-4PxRL-7Cz2HY-pG8jw-byqHPB-TwiTTZ-6Depb6-cHkHcC-cbxNKJ-czsQi7-eXzt92-btsEW3-9tT4Ry-UPmpge-fL4Xqp-dZhv78-edHh6Z-HRxSSm-fu5cWC-9pBCDc-9pBCVx-5cnx3i-6aMFsv-r9WqzB-73T7fS-6mexs8-deygHp-ehov43-U4JiZp-9TgyXF-9nwEyY-rx8Jm-eVZj5S-915ubJ-9pdKXG" title="Email"><img src="https://farm8.staticflickr.com/7173/13938681714_1d9ecbde50_z.jpg" width="640" height="426" alt="Email"></a>
 
 The email is one of the most effective means of business communication. It is fast, less intrusive and generally cheap to send. People usually find emails a more acceptable option than most forms of business communications. Likewise, in the marketing scene- where the same benefits apply.
 
-Unfortunately, many people struggle with making email marketing work for them. In most cases, businesses waste time and money sending newsletters that are hardly opened, let alone read. There is a science to email marketing; knowing when to send them, the length of each newsletter or how to manage a subscriber list. I spoke with [Kalexiko](https://www.kalexiko.com/) who are email marketing specialists [with a great email checker](https://www.emailchecker.com/) about the main ways to keep effective.
+Unfortunately, many people struggle with making email marketing work for them. In most cases, businesses waste time and money sending newsletters that are hardly opened, let alone read. There is a science to email marketing; knowing when to send them, the length of each newsletter or how to manage a subscriber list. I spoke with [Digital HZA a London Based Marketing Firm ](http://digital.hza.co.uk/) about the main ways to keep effective.
 
 
 ## Keep detailed and segmented lists
