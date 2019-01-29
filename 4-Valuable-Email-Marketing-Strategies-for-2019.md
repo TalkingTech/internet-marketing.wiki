@@ -2,7 +2,7 @@
 
 The email is one of the most effective means of business communication. It is fast, less intrusive and generally cheap to send. People usually find emails a more acceptable option than most forms of business communications. Likewise, in the marketing scene- where the same benefits apply.
 
-Unfortunately, many people struggle with making email marketing work for them. In most cases, businesses waste time and money sending newsletters that are hardly opened, let alone read. There is a science to email marketing; knowing when to send them, the length of each newsletter or how to manage a subscriber list. I spoke with [Digital HZA a London Based Marketing Firm ](http://digital.hza.co.uk/) about the main ways to keep effective.
+Unfortunately, many people struggle with making email marketing work for them. In most cases, businesses waste time and money sending newsletters that are hardly opened, let alone read. There is a science to email marketing; knowing when to send them, the length of each newsletter or how to manage a subscriber list. I spoke with [Digital HZA a London Based Marketing Firm ](http://digital.hza.co.uk/) about the main ways to keep effective with your [email marketing](http://digital.hza.co.uk/email-marketing/).
 
 
 ## Keep detailed and segmented lists
@@ -12,9 +12,9 @@ Apply segmentation techniques so you can send different newsletters to different
 
 ## Content is King…and Queen
 
-No matter what some people may say, content is still king. Now you have built your subscriber base, it is important to create communication that is relevant to them. Whatever they are, -newsletters, blogposts, or simple announcements- ensure you are hitting the right notes and telling your customers what they want to know, or creating something valuable for them.
+No matter what some people may say, [content is king](https://blog.scrunch.com/5-reasons-why-content-is-king) content is still king. Now you have built your subscriber base, it is important to create communication that is relevant to them. Whatever they are, -newsletters, blogposts, or simple announcements- ensure you are hitting the right notes and telling your customers what they want to know, or creating something valuable for them.
 
-Take into consideration, the structure and format of your email letters. Little things like theme, colour and language matters. Use the right call to action in your subject; “Sign up now and save 15%” or “Refer a friend and get $20 worth” are interesting headings. Beware of including words like “Free” and “Giveaway” because they could go straight to spam- people are that cynical!
+Take into consideration, the structure and format of your email letters. Little things like theme, colour and language matters. Use the right call to action in your subject; “Sign up now and save 15%” or “Refer a friend and get £20 worth” are interesting headings. Beware of including words like “Free” and “Giveaway” because they could go straight to spam- people are that cynical!
 
 ## Practice Permission Marketing
 
